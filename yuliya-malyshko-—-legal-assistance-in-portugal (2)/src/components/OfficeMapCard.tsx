@@ -143,9 +143,9 @@ function FaroOfficeMapInner({
       title={officeTitle}
     >
       <Pin
-        background="#C5A782"
-        borderColor="#8A6D49"
-        glyphColor="#1B1714"
+        background="#9C7A52"
+        borderColor="#3A2B1F"
+        glyphColor="#FBF8F3"
         scale={1.1}
       />
     </AdvancedMarker>
@@ -231,7 +231,7 @@ export function OfficeMapCard({
           >
             <GoogleMap
               mapId="DEMO_MAP_ID"
-              colorScheme="DARK"
+              colorScheme="LIGHT"
               defaultCenter={{ lat: 0, lng: 0 }}
               defaultZoom={2}
               gestureHandling="cooperative"
@@ -254,7 +254,7 @@ export function OfficeMapCard({
             src={embedIframeSrc}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="h-full w-full border-0 [filter:invert(90%)_hue-rotate(180deg)_brightness(92%)_contrast(88%)]"
+            className="h-full w-full border-0"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-[#181411] px-6 text-center text-sm text-[#9E8F81]">
@@ -264,7 +264,7 @@ export function OfficeMapCard({
 
         {/* Top-Left Architectural Office Overlay Badge */}
         <div className="pointer-events-none absolute top-4 left-4 right-4 z-10 sm:top-5 sm:left-5 sm:right-auto sm:max-w-sm">
-          <div className="flex items-center gap-3.5 border border-[#C2A484]/30 bg-[#1B1714]/92 px-4 py-3 backdrop-blur-md">
+          <div className="flex items-center gap-3.5 border border-[#C2A484]/35 bg-[#1B1714]/94 px-4 py-3 shadow-[0_10px_28px_rgba(27,23,20,0.3)] backdrop-blur-md">
             <span
               aria-hidden="true"
               className="inline-flex h-9 w-9 shrink-0 items-center justify-center border border-[#C2A484]/40 bg-[#261F1A] text-[#C5A782]"
