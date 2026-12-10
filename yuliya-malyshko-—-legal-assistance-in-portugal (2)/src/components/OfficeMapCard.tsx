@@ -143,9 +143,9 @@ function FaroOfficeMapInner({
       title={officeTitle}
     >
       <Pin
-        background="#9C7A52"
-        borderColor="#3A2B1F"
-        glyphColor="#FBF8F3"
+        background="#EA4335"
+        borderColor="#B31412"
+        glyphColor="#8C1D18"
         scale={1.1}
       />
     </AdvancedMarker>
@@ -231,7 +231,7 @@ export function OfficeMapCard({
           >
             <GoogleMap
               mapId="DEMO_MAP_ID"
-              colorScheme="LIGHT"
+              colorScheme="DARK"
               defaultCenter={{ lat: 0, lng: 0 }}
               defaultZoom={2}
               gestureHandling="cooperative"
@@ -254,7 +254,7 @@ export function OfficeMapCard({
             src={embedIframeSrc}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            className="h-full w-full border-0"
+            className="h-full w-full border-0 [filter:invert(90%)_hue-rotate(180deg)_brightness(92%)_contrast(88%)]"
           />
         ) : (
           <div className="flex h-full w-full items-center justify-center bg-[#181411] px-6 text-center text-sm text-[#9E8F81]">
